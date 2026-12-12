@@ -1,0 +1,1 @@
+# MailGuard uses only Python's standard library. No packages required.
