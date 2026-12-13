@@ -48,14 +48,11 @@ The screenshots below show the app interface and its example-message analysis. T
 
 ### Scanner — ready for a message
 
-![MailGuard scanner interface](docs/live-empty.png)
-
-### Live analysis — suspicious offer example
-
-![MailGuard spam analysis example](docs/screenshot-analysis.svg)
-
-The app includes **Everyday email** and **Suspicious offer** sample buttons so you can see both lower-risk and higher-risk results immediately.
-
+<img
+  src="https://github.com/MohammedGhouse-MGIT/email-spam-detection/blob/main/MailGuard%20%E2%80%94%20Inbox%20intelligence%20-%20Google%20Chrome%2012_12_2026%201_04_58%20PM.png?raw=true"
+  alt="MailGuard inbox intelligence preview"
+  width="100%"
+/>
 ## 🔄 How a scan works
 
 ```mermaid
